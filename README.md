@@ -115,7 +115,7 @@ Projeler, iş birlikleri, takım arkadaşlığı veya sadece sohbet etmek için 
 
 <!--SNAKE:START-->
 <div align="center">
-<img src="https://raw.githubusercontent.com/Rodinyamert48/Rodinyamert48/main/snake/board.svg?v=1796737094685" alt="Yılan oyunu" width="400"/>
+<img src="https://raw.githubusercontent.com/Rodinyamert48/Rodinyamert48/main/snake/board.svg?v=1796737535542" alt="Yılan oyunu" width="400"/>
 <br>
 <a href="https://github.com/Rodinyamert48/Rodinyamert48/issues/new?title=snake%3Aup&body=Sadece%20%22Submit%20new%20issue%22%20butonuna%20bas.%20Hamle%20otomatik%20oynanacak%20ve%20bu%20issue%20kapanacak."><kbd>&nbsp;⬆️ Yukarı&nbsp;</kbd></a> <a href="https://github.com/Rodinyamert48/Rodinyamert48/issues/new?title=snake%3Aleft&body=Sadece%20%22Submit%20new%20issue%22%20butonuna%20bas.%20Hamle%20otomatik%20oynanacak%20ve%20bu%20issue%20kapanacak."><kbd>&nbsp;⬅️ Sol&nbsp;</kbd></a> <a href="https://github.com/Rodinyamert48/Rodinyamert48/issues/new?title=snake%3Adown&body=Sadece%20%22Submit%20new%20issue%22%20butonuna%20bas.%20Hamle%20otomatik%20oynanacak%20ve%20bu%20issue%20kapanacak."><kbd>&nbsp;⬇️ Aşağı&nbsp;</kbd></a> <a href="https://github.com/Rodinyamert48/Rodinyamert48/issues/new?title=snake%3Aright&body=Sadece%20%22Submit%20new%20issue%22%20butonuna%20bas.%20Hamle%20otomatik%20oynanacak%20ve%20bu%20issue%20kapanacak."><kbd>&nbsp;➡️ Sağ&nbsp;</kbd></a> <a href="https://github.com/Rodinyamert48/Rodinyamert48/issues/new?title=snake%3Arestart&body=Sadece%20%22Submit%20new%20issue%22%20butonuna%20bas.%20Hamle%20otomatik%20oynanacak%20ve%20bu%20issue%20kapanacak."><kbd>&nbsp;🔄 Yeniden başlat&nbsp;</kbd></a>
 <br><sub>Bir butona tıkla → "Submit new issue" de → yılan bir adım ilerler. Yemi ye, kendine çarpma!</sub>
