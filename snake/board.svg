@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="314" viewBox="0 0 400 314">
+<rect width="400" height="314" rx="10" fill="#0D1117"/>
+<text x="12" y="22" font-family="monospace" font-size="13" fill="#00FF88">Skor: 0   En iyi: 0   Son hamle: @-</text>
+<defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#161B22"/><rect width="20" height="20" fill="#1C2128"/><rect x="20" y="20" width="20" height="20" fill="#1C2128"/></pattern></defs>
+<rect x="0" y="34" width="400" height="280" fill="url(#g)"/>
+<circle cx="230" cy="44" r="7" fill="#FF4D6D"/>
+<rect x="101" y="175" width="18" height="18" rx="4" fill="#00FF88"/>
+<rect x="81" y="175" width="18" height="18" rx="4" fill="#00C46A"/>
+<rect x="61" y="175" width="18" height="18" rx="4" fill="#00C46A"/>
+</svg>
